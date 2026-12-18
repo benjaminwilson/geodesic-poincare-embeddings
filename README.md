@@ -1,5 +1,7 @@
 # Poincaré Embeddings with "geodesic" updates
 
+_This work was undertaken at Lateral GmbH, where the repository originally resided. All rights remain with Lateral GmbH._
+
 This is an adaption Nickel &amp; Kiela's [Poincaré Embeddings for Learning Hierarchical Representations](https://papers.nips.cc/paper/7213-poincare-embeddings-for-learning-hierarchical-representations) to use the exponential map (instead of the retraction) for gradient descent, thereby properly respecting the hyperbolic geometry.
 For an explanation of the difference, see [Gradient descent in hyperbolic space](https://arxiv.org/abs/1805.08207).
 
